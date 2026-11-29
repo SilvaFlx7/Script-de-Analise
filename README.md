@@ -1,4 +1,4 @@
-Execute como Adminsistrador pelo PowerShell e escolha a opção desejada.
+Execute como Adminsistrador o arquivo .Bat e escolha a opção desejada.
 
 Esse Script analisa de forma profunda o PC em busca de virus como;
 
